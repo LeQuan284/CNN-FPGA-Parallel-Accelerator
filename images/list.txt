@@ -1,0 +1,5 @@
+images/noise.mem 5
+images/zero.mem 6
+images/shift.mem 5
+images/sparse.mem 6
+mem/image.mem 5

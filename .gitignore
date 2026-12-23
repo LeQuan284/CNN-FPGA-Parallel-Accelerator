@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+venv_esp32/
+*.vcd
+*.fst
+*.log
+*.jou
+*.tmp
+*.bak
+.DS_Store
+.vscode/
+.idea/

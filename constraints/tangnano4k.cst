@@ -1,0 +1,10 @@
+// Tang Nano 4K (GW1NSR-LV4CQN48PC6/I5) - top module: top_board
+// CHUA KIEM TRA tren board that: doi chieu voi anh Pinmap / so do mach cua Sipeed.
+IO_LOC "clk"      45;     // dao dong 27 MHz
+IO_PORT "clk"      IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+IO_LOC "rst_n"    15;     // nut nhan tren board, muc thap khi nhan
+IO_PORT "rst_n"    IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "uart_txd" 19;     // TX tu FPGA sang PC. Neu terminal khong thay gi, thu doi sang 20
+IO_PORT "uart_txd" IO_TYPE=LVCMOS33 PULL_MODE=UP;
